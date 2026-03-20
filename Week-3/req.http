@@ -1,0 +1,36 @@
+
+###Product 
+### read all products
+GET  http://localhost:4545/product-api/products
+
+###read a product by productID
+GET http://localhost:4545/product-api/products/4
+
+###create new products
+POST http://localhost:4545/product-api/products
+Content-Type: application/json
+
+{
+    "productId": 4,
+    "productName": "Washing Machine",
+    "price": 45000,
+    "brand": "Samsung"
+}
+
+### update the products
+PUT http://localhost:4545/product-api/products/4
+Content-Type: application/json
+
+{
+    "productId": 4,
+    "productName": "Washing Machine",
+    "price": 49000,
+    "brand": "Samsung"
+}
+
+###Add product to user cart
+PUT http://localhost:4545/user-api/cart/product-id/69b2604fa662aa8a01b5d855
+
+
+### delete the products
+DELETE http://localhost:4545/product-api/products/4
